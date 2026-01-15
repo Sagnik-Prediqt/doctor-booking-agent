@@ -1,0 +1,98 @@
+# ===============================
+# Python bytecode & cache
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual environments
+# ===============================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===============================
+# Environment variables & secrets
+# ===============================
+.env.*
+*.env
+*.key
+*.pem
+
+# ===============================
+# Packaging / distribution
+# ===============================
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# ===============================
+# Installer logs
+# ===============================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===============================
+# Unit test / coverage reports
+# ===============================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints
+
+# ===============================
+# IDE / Editor files
+# ===============================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# ===============================
+# OS-specific files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Database / local data
+# ===============================
+*.sqlite3
+*.db
+
+# ===============================
+# MyPy / Pyright
+# ===============================
+.mypy_cache/
+.pyright/
+
+# ===============================
+# PyCharm
+# ===============================
+.idea/

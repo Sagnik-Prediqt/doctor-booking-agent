@@ -1,0 +1,38 @@
+Dr. Amit Sharma is a Cardiologist.He seats in City Health Clinic. Available Monday to Friday from 10 AM to 4 PM.
+Dr. Souvik Koley is a Cardiologist.He seats in Health World Hospital. Available Monday to Friday from 11 AM to 6 PM.
+Dr. Rakesh Gupta is a Cardiologist.He seats in Heart Care Hospital. Available Tuesday to Saturday from 12 PM to 7 PM.
+Dr. Mahesh Biswas is a Cardiologist.He seats in IQ City Hospital. Available Friday to Monday from 1 PM to 8 PM.
+
+Dr. Neha Verma is a Dentist.She seats in Smile Dental Care. Available Tuesday and Thursday from 11 AM to 3 PM.
+Dr. Rohit Mehta is a Dentist.He seats in Bright Teeth Clinic. Available Sunday and Friday from 9 AM to 1 PM.
+Dr. Hardik Gupta is a Dentist.He seats in Smile Clinic. Available Monday and Wednesday from 10 AM to 5 PM.
+Dr. Avhradeep Mallick is a Dentist.He seats in Dental Care. Available Saturday and Sunday from 11 AM to 6 PM.
+
+
+Dr. Pooja Singh is a Dermatologist.She seats in SkinCare Clinic. Available Friday from 12 PM to 5 PM.
+Dr. Anjali Sen is a Dermatologist.She seats in Derma Plus. Available Sunday and Wednesday from 10 AM to 4 PM.
+Dr. Ayush Barman is a Dermatologist.He seats in Dermato Care. Available Monday and Thursday from 11 AM to 3 PM.
+Dr. Avishake Sharma is a Dermatologist.He seats in Skin Cura Plus. Available Saturday and Sunday from 9 AM to 2 PM.
+
+
+Dr. Sanjay Mukherjee is a Neurology specialist. .He seats in Neuro Health Center. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Ritu Banerjee is a Neurology specialist. She seats in Brain Care Clinic. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Arjun Malhotra is a Neurology specialist. He seats in Neuro Plus Hospital. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Kunal Das is a Neurology specialist. He seats in Mind & Brain Institute. Available Monday and Wednesday from 9 AM to 1 PM.
+
+
+Dr. Vikram Singh is an Orthopedic. He seats in Bone & Joint Hospital. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Pankaj Roy is an Orthopedic. He seats in OrthoCare Clinic. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Suman Dey is an Orthopedic. He seats in Joint Relief Center. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Anirban Ghosh is an Orthopedic. He seats in Advanced Ortho. Available Monday and Wednesday from 9 AM to 1 PM.
+
+
+
+Dr. Rina Chatterjee is a pediatrician. She seats in Child Care Clinic. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Abhishek Paul is a pediatrician. He seats in Kids Health Center. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Neelima Das is a pediatrician. She seats in Pediatric Plus. Available Monday and Wednesday from 9 AM to 1 PM.
+Dr. Sourav Banerjee is a pediatrician. He seats in Happy Kids Hospital. Available Monday and Wednesday from 9 AM to 1 PM.
+        
+      
+        
+
